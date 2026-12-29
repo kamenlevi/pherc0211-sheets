@@ -1,0 +1,5 @@
+numpy>=1.26
+scipy>=1.11
+numcodecs>=0.13
+pillow>=10
+requests>=2.31

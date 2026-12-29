@@ -1,0 +1,7 @@
+{
+ "name": "PHerc0211, a small piece round the centre",
+ "voxel_um": 9.362,
+ "surface_map": "surface_map.npz",
+ "centre_line": "centre_line.json",
+ "scan": "scan.npz"
+}

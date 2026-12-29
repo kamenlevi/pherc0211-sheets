@@ -1,0 +1,40 @@
+{
+ "scale": [
+  0.25,
+  0.25
+ ],
+ "name": "T024_z06829_a",
+ "turn": 24,
+ "source": "PHerc0211, scan 20250821151803, 9.362 um",
+ "place_in_turn": [
+  428,
+  703
+ ],
+ "trust": {
+  "folder": "clean",
+  "turn_number": "usually right",
+  "shape_passes": "yes",
+  "held_back_by": "",
+  "crowding": 0.25144437615242776,
+  "jumps": 0.0014751075599262447,
+  "on_map": 0.998340503995083,
+  "double": 0.7535341118623233,
+  "peak": 2.0,
+  "second_count": "same"
+ },
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "T024_z06829_a",
+ "bbox": [
+  [
+   2466.3955078125,
+   3140.958251953125,
+   6832.0
+  ],
+  [
+   4080.475830078125,
+   3854.782470703125,
+   8536.0
+  ]
+ ]
+}
